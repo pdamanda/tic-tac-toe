@@ -1,0 +1,45 @@
+.game{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    min-height: 100vh; 
+}
+.board {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.title{
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+.status{
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+.reset {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1.3em;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: #6c5ce7; border: none;
+    color: aliceblue;
+    border: none;
+    border-radius: 16px;
+}
+.reset:hover{
+    box-shadow: 0 0 10px 3px cyan;
+}
+
+.winner{
+    color:cyan;
+}
