@@ -1,16 +1,26 @@
-# React + Vite
+# Jogo da Velha
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um jogo da velha desenvolvido com React e JavaScript.
 
-Currently, two official plugins are available:
+Atividade do curso de React — IFSC.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<p align="center">
+  <img src="https://img.shields.io/badge/React-6C5CE7?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-6C5CE7?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-6C5CE7?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-6C5CE7?style=for-the-badge&logo=vite&logoColor=white" />
+</p>
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Preview
 
-## Expanding the ESLint configuration
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pdamanda/tic-tac-toe/main/src/assets/game.png" width="420" alt="Jogo da Velha" />
+</p>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pdamanda/tic-tac-toe/main/src/assets/winner.png" width="420" alt="Tela de vitória" />
+</p>
+
+---
